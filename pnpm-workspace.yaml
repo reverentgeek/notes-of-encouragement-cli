@@ -1,2 +1,3 @@
 minimumReleaseAgeExclude:
   - eslint-config-reverentgeek
+  - globals@17.15.0
